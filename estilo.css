@@ -1,0 +1,18 @@
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+.pattern-dots {
+  background-image: url('../images/dots.png');
+  background-repeat: repeat;
+}
+
+.pattern-squares {
+  background-image: url('../images/squares.png');
+  background-repeat: repeat;
+}
+
+.pattern-waves {
+  background-image: url('../images/waves.png');
+  background-repeat: repeat;
+}
